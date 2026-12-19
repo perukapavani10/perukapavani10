@@ -1,18 +1,19 @@
 <div align="center">
 
-👋 Hi, I'm Pavani Peruka!
+<h1>👋 Hi, I'm Pavani Peruka!</h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=1000&color=7C3AED&center=true&vCenter=true&width=750&lines=Python+Developer+%F0%9F%90%8D;AI+%26+Machine+Learning+Enthusiast+%F0%9F%A4%96;Building+Smart+AI+Applications+%F0%9F%9A%80;Passionate+Problem+Solver+%F0%9F%92%A1" />
 
-![GitHub followers](https://img.shields.io/github/followers/perukapavani10-lgtm?label=Followers&style=social) ![GitHub stars](https://img.shields.io/github/stars/perukapavani10-lgtm?label=Stars&style=social)
+!GitHub followers !GitHub stars
 
-🚀 Python Developer | AI Enthusiast | Problem Solver
+<h2>🚀 Python Developer | AI Enthusiast | Problem Solver</h2>
 
 I am passionate about Python programming, Artificial Intelligence, and Machine Learning. I enjoy exploring new technologies and building innovative applications that solve real-world problems.
 
 </div>
 
-👩‍💻 About Me
+<h2>👩‍💻 About Me</h2>
+
 🎓 Computer Science and Engineering Student.
 🐍 Passionate about Python programming.
 🤖 Interested in Artificial Intelligence and Machine Learning.
@@ -22,7 +23,8 @@ I am passionate about Python programming, Artificial Intelligence, and Machine L
 💡 Love solving real-world problems through technology.
 🌱 Always learning and improving my technical skills.
 🤝 Open to collaborations and learning opportunities.
-🛠️ Tech Stack
+
+<h2>🛠️ Tech Stack</h2>
 
 <div align="center">
 
@@ -37,13 +39,13 @@ I am passionate about Python programming, Artificial Intelligence, and Machine L
 
 </div>
 
-🌟 Featured Projects
+<h2>🌟 Featured Projects</h2>
 
 I'm currently exploring Python, Artificial Intelligence, and Machine Learning projects.
 
 Stay tuned for my upcoming projects! 🚀
 
-📊 GitHub Statistics
+<h2>📊 GitHub Statistics</h2>
 
 <div align="center">
 
@@ -55,7 +57,7 @@ Stay tuned for my upcoming projects! 🚀
 
 </div>
 
-📫 Connect With Me
+<h2>📫 Connect With Me</h2>
 
 <div align="center">
 
@@ -71,9 +73,9 @@ Stay tuned for my upcoming projects! 🚀
 
 <div align="center">
 
-💜 Thanks for visiting my GitHub profile!
+<h2>💜 Thanks for visiting my GitHub profile!</h2>
 
-Keep Learning | Keep Building | Keep Innovating 🚀
+<h3>Keep Learning | Keep Building | Keep Innovating 🚀</h3>
 
 <img src="https://komarev.com/ghpvc/?username=perukapavani10-lgtm&label=Profile%20Views&color=7C3AED&style=flat-square" />
 
